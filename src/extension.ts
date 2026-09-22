@@ -15,7 +15,7 @@ import * as vscode from 'vscode';
  */
 const ENDPOINT = 'https://letsweft.com/api/mcp';
 const BOARD_URL =
-  'https://letsweft.com/app?utm_source=vscode-extension&utm_medium=extension&utm_campaign=evergreen';
+  'https://letsweft.com/board?utm_source=vscode-extension&utm_medium=extension&utm_campaign=evergreen';
 
 export function activate(context: vscode.ExtensionContext) {
   // The version travels with the definition: when it changes, VS Code tells
