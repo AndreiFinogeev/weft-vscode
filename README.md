@@ -1,11 +1,15 @@
-# Weft — a Scrumban board your AI drives
+# Weft for VS Code
+
+**One board for you and your AI: hand tasks to ChatGPT, Claude, Cursor or Codex
+and get a report back.**
 
 Install this extension and agent mode gains a board. Ask for work to be
 captured, moved or closed in plain language, and it lands on a real board you
 can open on the web or your phone — one that outlives the chat session.
 
 [Weft](https://letsweft.com/?utm_source=vscode-marketplace&utm_medium=extension&utm_campaign=evergreen)
-is a hosted service. There is nothing to install or run locally: the extension
+is the AI task manager for solo founders and small teams, run as a hosted
+service. There is nothing to install or run locally: the extension
 registers one remote MCP server, and VS Code signs you in with OAuth the first
 time a tool is used. No API key to paste.
 
